@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selvia Dental Care (SDC) — Dokter Gigi Ramah Anak &amp; Transparan di Singaraja, Bali</title>
+  <meta name="description" content="Selvia Dental Care (SDC) di Baktiseraga, Singaraja, Bali. Perawatan gigi nyaman, ramah anak, steril, dan transparan tarif sebelum tindakan. Buka sesi pagi & sore." />
+
+  <!-- Open Graph untuk pratinjau rapi saat tautan dibagikan di WhatsApp / Instagram -->
+  <meta property="og:title" content="Selvia Dental Care (SDC) — Klinik Gigi Singaraja, Bali" />
+  <meta property="og:description" content="Perawatan gigi nyaman, ramah anak, dan transparan tarif di Baktiseraga, Singaraja. Reservasi mudah via WhatsApp." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              200: '#99F6E4',
+              600: '#0D9488',
+              700: '#0F766E',
+              800: '#115E59',
+              900: '#134E4A',
+            },
+            wa: {
+              500: '#22C55E',
+              600: '#16A34A',
+              700: '#15803D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Styles untuk kenyamanan mobile & horizontal swipe ulasan -->
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Menyembunyikan scrollbar pada slider ulasan mobile namun tetap bisa di-swipe halus */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Animasi rotasi ikon FAQ */
+    .faq-chevron {
+      transition: transform 0.25s ease;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+
+  <!-- Local SEO Schema Markup (JSON-LD) untuk Klinik Gigi di Singaraja, Bali -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Selvia Dental Care (SDC)",
+    "description": "Klinik gigi keluarga di Singaraja, Bali dengan pendekatan ramah anak, standar alat steril, dan transparansi tarif sebelum tindakan.",
+    "telephone": "+6282235073720",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Sermakarma No. 85x, Baktiseraga",
+      "addressLocality": "Singaraja, Kec. Buleleng",
+      "addressRegion": "Bali",
+      "postalCode": "81119",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "12:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "16:00",
+        "closes": "20:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "45"
+    }
+  }
+  </script>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-brand-100 selection:text-brand-800">
+
+  <!-- =====================================================================
+       A. STICKY NAVBAR (DESAIN RINGKAS & RAMAH JEMPOL DI MOBILE)
+  ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-3">
+      
+      <!-- Logo Klinik -->
+      <a href="#" class="flex items-center gap-2.5 group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-brand-700 text-white flex items-center justify-center shadow-sm group-hover:bg-brand-800 transition-colors shrink-0">
+          <!-- Ikon Gigi & Senyum Custom SVG -->
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3C9.2 3 7.5 4.3 6.2 4.3C4.6 4.3 3.5 5.6 3.5 7.7C3.5 10.6 4.9 13.7 6.1 17.5C6.7 19.4 7.7 21 9 21C10.2 21 10.7 19.6 11.2 17.8C11.5 16.8 12.5 16.8 12.8 17.8C13.3 19.6 13.8 21 15 21C16.3 21 17.3 19.4 17.9 17.5C19.1 13.7 20.5 10.6 20.5 7.7C20.5 5.6 19.4 4.3 17.8 4.3C16.5 4.3 14.8 3 12 3Z"/>
+            <path d="M9.5 10.5C10.5 11.5 13.5 11.5 14.5 10.5" stroke-width="1.8"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-extrabold text-lg tracking-tight text-slate-900">SDC</span>
+          <span class="block text-xs font-medium text-brand-700">Selvia Dental Care</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#layanan" data-i18n="navServices" class="hover:text-brand-700 transition-colors">Layanan</a>
+        <a href="#keunggulan" data-i18n="navWhy" class="hover:text-brand-700 transition-colors">Keunggulan</a>
+        <a href="#dokter" data-i18n="navDoctor" class="hover:text-brand-700 transition-colors">Dokter</a>
+        <a href="#ulasan" data-i18n="navReviews" class="hover:text-brand-700 transition-colors">Ulasan</a>
+        <a href="#lokasi" data-i18n="navLocation" class="hover:text-brand-700 transition-colors">Jadwal &amp; Lokasi</a>
+      </nav>
+
+      <!-- Kontrol Kanan: Toggle Bahasa ID|EN + Tombol Booking WA / Hamburger Mobile -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Switcher Bahasa ID / EN -->
+        <div class="inline-flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200/70" role="group" aria-label="Pilih Bahasa">
+          <button type="button" id="btn-lang-id" onclick="setLanguage('id')" class="px-2.5 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-brand-700 shadow-sm">
+            ID
+          </button>
+          <button type="button" id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-500 hover:text-slate-800">
+            EN
+          </button>
+        </div>
+
+        <!-- Tombol Booking WA Desktop -->
+        <a id="nav-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-wa-600 hover:bg-wa-700 text-white text-sm font-bold shadow-sm transition-all">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span data-i18n="navBookBtn">Booking via WA</span>
+        </a>
+
+        <!-- Tombol Menu Mobile (Hamburger) -->
+        <button type="button" id="mobile-menu-toggle" aria-label="Buka Menu Navigasi" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 active:bg-slate-100 transition-colors">
+          <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Dropdown Drawer Navigasi Mobile -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 shadow-lg">
+      <nav class="flex flex-col space-y-1">
+        <a href="#layanan" onclick="closeMobileMenu()" data-i18n="navServices" class="px-3 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700">Layanan</a>
+        <a href="#keunggulan" onclick="closeMobileMenu()" data-i18n="navWhy" class="px-3 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700">Keunggulan</a>
+        <a href="#dokter" onclick="closeMobileMenu()" data-i18n="navDoctor" class="px-3 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700">Dokter</a>
+        <a href="#ulasan" onclick="closeMobileMenu()" data-i18n="navReviews" class="px-3 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700">Ulasan</a>
+        <a href="#faq" onclick="closeMobileMenu()" data-i18n="navFaq" class="px-3 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700">Pertanyaan Umum (FAQ)</a>
+        <a href="#lokasi" onclick="closeMobileMenu()" data-i18n="navLocation" class="px-3 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-brand-50 hover:text-brand-700">Jadwal &amp; Lokasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         B. HERO SECTION (ABOVE THE FOLD — LANGSUNG TERLIHAT DI LAYAR HP)
+    ====================================================================== -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/70 via-white to-white pt-6 pb-12 md:pt-14 md:pb-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          
+          <!-- Kolom Teks & CTA (Kiri di Desktop, Atas di HP) -->
+          <div class="lg:col-span-7 space-y-5 md:space-y-6">
+            <!-- Trust Badge Rating Google -->
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-brand-200/80 shadow-xs">
+              <div class="flex items-center text-amber-400" aria-hidden="true">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <span data-i18n="heroBadge" class="text-xs sm:text-sm font-bold text-slate-700">5.0 Rating Google Maps • Singaraja, Bali</span>
+            </div>
+
+            <!-- Headline Utama -->
+            <h1 data-i18n="heroTitle" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.18]">
+              Perawatan Gigi Nyaman, Ramah Anak, dan Transparan di Singaraja
+            </h1>
+
+            <!-- Sub-headline -->
+            <p data-i18n="heroSubtitle" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+              Di <strong class="text-slate-800 font-semibold">Selvia Dental Care (SDC)</strong>, setiap tindakan selalu diawali penjelasan prosedur dan rincian tarif secara terbuka. Melayani jadwal pagi dan sore dengan standar alat steril untuk kenyamanan seluruh keluarga.
+            </p>
+
+            <!-- Tombol CTA Utama & Sekunder (Full Width di HP agar mudah di-tap) -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+              <a id="hero-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 min-h-[54px] px-6 py-3.5 rounded-2xl bg-wa-600 hover:bg-wa-700 active:scale-[0.99] text-white font-bold text-base shadow-lg shadow-wa-600/20 transition-all">
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span data-i18n="heroPrimaryCta">Reservasi Jadwal via WhatsApp</span>
+              </a>
+              <a href="#layanan" class="inline-flex items-center justify-center gap-2 min-h-[54px] px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-slate-700 font-bold text-base border border-slate-200 transition-colors">
+                <span data-i18n="heroSecondaryCta">Lihat Daftar Layanan</span>
+                <svg class="w-4 h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+            </div>
+
+            <!-- Info Singkat Lokasi & Jam Praktik -->
+            <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-500">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-brand-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span>Jl. Sermakarma No. 85x, Baktiseraga</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-brand-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span data-i18n="heroHoursQuick">Senin–Sabtu: 08.00–12.00 &amp; 16.00–20.00</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Kolom Visual Klinik (Kanan di Desktop, Bawah di HP) -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-3xl overflow-hidden bg-brand-100 border border-slate-200/80 shadow-xl">
+              <img
+                id="hero-clinic-img"
+                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x680/0F766E/FFFFFF?text=Selvia+Dental+Care+Singaraja';"
+                alt="Ruang Praktik Klinik Gigi Selvia Dental Care Singaraja"
+                class="w-full h-64 sm:h-80 lg:h-[420px] object-cover"
+              />
+              <!-- Floating Badge di atas Gambar -->
+              <div class="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 bg-white/95 backdrop-blur-md p-3.5 sm:p-4 rounded-2xl shadow-md border border-slate-100 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <p data-i18n="heroFloatTitle" class="text-sm font-bold text-slate-900">Sesi Pagi &amp; Sore • Senin–Sabtu</p>
+                  <p data-i18n="heroFloatSub" class="text-xs text-slate-500">Info estimasi tarif selalu dijelaskan di awal</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         C. 4 PILAR KEPERCAYAAN (WHY CHOOSE SDC — BERDASARKAN REVIEW ASLI)
+    ====================================================================== -->
+    <section id="keunggulan" class="py-12 md:py-16 bg-slate-50 border-y border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-8 md:mb-12">
+          <span data-i18n="whyTag" class="inline-block text-xs font-extrabold uppercase tracking-wider text-brand-700 bg-brand-100/70 px-3 py-1 rounded-full mb-2">Mengapa Memilih SDC</span>
+          <h2 data-i18n="whyHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Kenyamanan Pasien adalah Prioritas Utama Kami</h2>
+        </div>
+
+        <div id="pillars-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <!-- Diisi otomatis dari CLINIC_CONFIG -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         D. KATALOG LAYANAN (6 LAYANAN + SMART PRE-FILLED WHATSAPP)
+    ====================================================================== -->
+    <section id="layanan" class="py-14 md:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10 md:mb-12">
+          <span data-i18n="servicesTag" class="inline-block text-xs font-extrabold uppercase tracking-wider text-brand-700 bg-brand-50 border border-brand-200 px-3 py-1 rounded-full mb-2">Layanan Perawatan Gigi</span>
+          <h2 data-i18n="servicesHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Solusi Kesehatan &amp; Estetika Gigi Keluarga</h2>
+          <p data-i18n="servicesSub" class="mt-2.5 text-slate-600 text-base">Klik tombol pada layanan di bawah untuk menanyakan jadwal atau estimasi biaya langsung melalui WhatsApp.</p>
+        </div>
+
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <!-- Diisi otomatis dari CLINIC_CONFIG -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         E. PROFIL DOKTER & PENDEKATAN KLINIK
+    ====================================================================== -->
+    <section id="dokter" class="py-14 md:py-20 bg-slate-50 border-y border-slate-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/80 shadow-sm">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Foto Dokter -->
+            <div class="lg:col-span-5">
+              <div class="relative rounded-2xl overflow-hidden bg-brand-50 border border-slate-100">
+                <img
+                  id="doctor-img"
+                  src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x800/CCFBF1/0F766E?text=drg.+Selvia';"
+                  alt="Praktisi Dokter Gigi Selvia Dental Care"
+                  class="w-full h-72 sm:h-80 lg:h-96 object-cover object-top"
+                />
+                <div class="absolute top-3 left-3 bg-brand-700 text-white text-xs font-bold px-3 py-1.5 rounded-xl shadow">
+                  <span data-i18n="doctorBadge">Praktisi Utama SDC</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cerita & Pendekatan Dokter -->
+            <div class="lg:col-span-7 space-y-4 sm:space-y-5">
+              <span data-i18n="doctorTag" class="inline-block text-xs font-extrabold uppercase tracking-wider text-brand-700">Tentang Dokter &amp; Klinik</span>
+              <h2 id="doctor-name" class="text-2xl sm:text-3xl font-extrabold text-slate-900">drg. Selvia</h2>
+              <p id="doctor-role" class="text-sm font-semibold text-brand-700 -mt-2">Dokter Gigi Praktisi — Selvia Dental Care Singaraja</p>
+              
+              <p id="doctor-bio" class="text-slate-600 leading-relaxed text-base">
+                Kami memahami bahwa berkunjung ke dokter gigi sering kali menimbulkan rasa cemas—baik bagi anak-anak maupun orang dewasa. Di Selvia Dental Care, kami meluangkan waktu untuk mendengar keluhan Anda, menjelaskan rencana perawatan beserta rincian biayanya secara terbuka sebelum tindakan dimulai, serta menciptakan suasana klinik yang hangat dan menenangkan.
+              </p>
+
+              <!-- 3 Poin Komitmen -->
+              <ul id="doctor-highlights" class="space-y-2.5 pt-1">
+                <!-- Diisi otomatis dari CLINIC_CONFIG -->
+              </ul>
+
+              <div class="pt-2">
+                <a id="doctor-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm transition-colors">
+                  <span data-i18n="doctorCta">Konsultasi Keluhan via WhatsApp</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         F. ULASAN PASIEN ASLI GOOGLE MAPS (SWIPEABLE DI MOBILE)
+    ====================================================================== -->
+    <section id="ulasan" class="py-14 md:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header Ulasan Google -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 md:mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 mb-3">
+              <!-- Google G SVG -->
+              <svg class="w-4 h-4" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+              </svg>
+              <span class="text-xs font-bold text-slate-700">Google Maps Reviews • 5.0 ★★★★★</span>
+            </div>
+            <h2 data-i18n="reviewsHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Apa Kata Pasien Selvia Dental Care?</h2>
+            <p data-i18n="reviewsSwipeHint" class="md:hidden text-xs font-medium text-brand-700 mt-1.5">← Geser ke samping untuk membaca ulasan lainnya →</p>
+          </div>
+
+          <a id="maps-reviews-link" href="https://share.google/MniJuc8773NsAOd1s" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-800 text-sm font-bold border border-slate-200 transition-colors self-start md:self-auto">
+            <span data-i18n="reviewsAllBtn">Lihat di Google Maps</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+        </div>
+
+        <!-- Container Kartu Ulasan: Horizontal Swipe di Mobile, Grid 3 Kolom di Desktop -->
+        <div id="reviews-container" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-6 md:overflow-visible no-scrollbar">
+          <!-- Diisi otomatis dari CLINIC_CONFIG -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         G. PERTANYAAN UMUM (FAQ ACCORDION)
+    ====================================================================== -->
+    <section id="faq" class="py-14 md:py-20 bg-slate-50 border-y border-slate-100">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8 md:mb-10">
+          <span data-i18n="faqTag" class="inline-block text-xs font-extrabold uppercase tracking-wider text-brand-700 bg-brand-100/70 px-3 py-1 rounded-full mb-2">Informasi Pasien</span>
+          <h2 data-i18n="faqHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Pertanyaan yang Sering Diajukan</h2>
+        </div>
+
+        <div id="faq-list" class="space-y-3">
+          <!-- Diisi otomatis dari CLINIC_CONFIG -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         H. JADWAL PRAKTIK, LOKASI & PETA INTERAKTIF
+    ====================================================================== -->
+    <section id="lokasi" class="py-14 md:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10 md:mb-12">
+          <span data-i18n="locTag" class="inline-block text-xs font-extrabold uppercase tracking-wider text-brand-700 bg-brand-50 border border-brand-200 px-3 py-1 rounded-full mb-2">Kunjungi Klinik Kami</span>
+          <h2 data-i18n="locHeading" class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Jadwal Praktik &amp; Lokasi di Singaraja</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+          
+          <!-- Kolom Kiri: Tabel Jam Praktik + Alamat -->
+          <div class="lg:col-span-6 bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/80 space-y-6">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <h3 data-i18n="hoursTitle" class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                  <svg class="w-5 h-5 text-brand-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <span>Jam Praktik Mingguan</span>
+                </h3>
+                <span class="text-xs font-bold text-brand-700 bg-brand-100 px-2.5 py-1 rounded-lg">WITA (Bali)</span>
+              </div>
+
+              <div id="hours-table" class="divide-y divide-slate-200/80 bg-white rounded-2xl border border-slate-200/70 px-4">
+                <!-- Diisi otomatis dari CLINIC_CONFIG + highlight hari ini -->
+              </div>
+            </div>
+
+            <!-- Alamat & Kontak -->
+            <div class="space-y-3 pt-1">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <p data-i18n="addressLabel" class="text-xs font-bold uppercase tracking-wider text-slate-400">Alamat Klinik</p>
+                  <p class="text-sm sm:text-base font-semibold text-slate-800 mt-0.5">
+                    Jl. Sermakarma No. 85x, Baktiseraga, Kec. Buleleng, Kabupaten Buleleng, Bali 81119
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-xl bg-green-100 text-wa-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                </div>
+                <div>
+                  <p data-i18n="waLabel" class="text-xs font-bold uppercase tracking-wider text-slate-400">WhatsApp Reservasi</p>
+                  <p class="text-sm sm:text-base font-bold text-slate-900 mt-0.5">0822-3507-3720</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Embed Google Maps + 2 Tombol Besar -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100 h-72 sm:h-80 lg:h-[360px]">
+              <iframe
+                title="Peta Lokasi Selvia Dental Care Singaraja"
+                src="https://maps.google.com/maps?q=Jl.%20Sermakarma%20No%2085x%20Baktiseraga%20Singaraja%20Bali&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <a href="https://share.google/MniJuc8773NsAOd1s" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-5 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors">
+                <svg class="w-4 h-4 text-brand-200 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                <span data-i18n="openMapsBtn">Buka di Google Maps</span>
+              </a>
+              <a id="bottom-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-5 py-3 rounded-2xl bg-wa-600 hover:bg-wa-700 text-white font-bold text-sm shadow-md shadow-wa-600/20 transition-colors">
+                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span data-i18n="chatWaNowBtn">Chat WhatsApp Sekarang</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       I. FOOTER (DENGAN PADDING BAWAH EKSTRA DI MOBILE AGAR TIDAK TERTUTUP STICKY BAR)
+  ====================================================================== -->
+  <footer class="bg-slate-900 text-slate-300 pt-12 pb-28 md:pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-800">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-brand-700 text-white flex items-center justify-center font-extrabold">
+            SDC
+          </div>
+          <div>
+            <p class="font-bold text-white text-base">Selvia Dental Care (SDC)</p>
+            <p class="text-xs text-slate-400">Jl. Sermakarma No. 85x, Baktiseraga, Singaraja, Bali 81119</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+          <a href="#layanan" data-i18n="navServices" class="hover:text-white transition-colors">Layanan</a>
+          <a href="#keunggulan" data-i18n="navWhy" class="hover:text-white transition-colors">Keunggulan</a>
+          <a href="#dokter" data-i18n="navDoctor" class="hover:text-white transition-colors">Dokter</a>
+          <a href="#ulasan" data-i18n="navReviews" class="hover:text-white transition-colors">Ulasan</a>
+          <a href="#lokasi" data-i18n="navLocation" class="hover:text-white transition-colors">Jadwal &amp; Lokasi</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <p>© 2026 Selvia Dental Care (SDC). All rights reserved.</p>
+        <p>Singaraja, Buleleng — Bali</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       J. STICKY BOTTOM BAR (KHUSUS LAYAR HP / MOBILE THUMB-ZONE UX)
+  ====================================================================== -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2.5 shadow-[0_-4px_20px_rgba(15,23,42,0.08)]">
+    <div class="flex items-center gap-2.5 max-w-md mx-auto">
+      <!-- Tombol Lokasi (38% Lebar) -->
+      <a href="https://share.google/MniJuc8773NsAOd1s" target="_blank" rel="noopener noreferrer" class="w-[38%] inline-flex items-center justify-center gap-1.5 min-h-[48px] px-3 py-2.5 rounded-xl bg-slate-100 active:bg-slate-200 text-slate-800 font-bold text-sm border border-slate-200/80 transition-colors">
+        <svg class="w-4 h-4 text-brand-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <span data-i18n="stickyLocBtn">Lokasi</span>
+      </a>
+
+      <!-- Tombol Booking WhatsApp (62% Lebar) -->
+      <a id="sticky-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-[62%] inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-xl bg-wa-600 active:bg-wa-700 text-white font-bold text-sm shadow-md shadow-wa-600/25 transition-colors">
+        <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span data-i18n="stickyWaBtn">Booking via WA</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: KONFIGURASI TERPUSAT (CLINIC_CONFIG) & LOGIKA INTERAKTIF
+  ====================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * CLINIC_CONFIG — PENGATURAN TERPUSAT SELVIA DENTAL CARE (SDC)
+     * Edit data di bawah ini jika ingin mengganti nama dokter, nomor WA,
+     * daftar layanan dummy, foto, atau menambahkan ulasan baru.
+     * =========================================================================
+     */
+    const CLINIC_CONFIG = {
+      whatsappNumber: "6282235073720",
+      googleMapsLink: "https://share.google/MniJuc8773NsAOd1s",
+
+      // Profil Dokter (Saat ini menggunakan data dummy yang mudah diubah)
+      doctor: {
+        name: "drg. Selvia",
+        photoUrl: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+        role: {
+          id: "Dokter Gigi Praktisi — Selvia Dental Care Singaraja",
+          en: "Practicing Dentist — Selvia Dental Care Singaraja"
+        },
+        bio: {
+          id: "Kami memahami bahwa berkunjung ke dokter gigi sering kali menimbulkan rasa cemas—baik bagi anak-anak maupun orang dewasa. Di Selvia Dental Care, kami meluangkan waktu untuk mendengar keluhan Anda, menjelaskan rencana perawatan beserta rincian biayanya secara terbuka sebelum tindakan dimulai, serta menciptakan suasana klinik yang hangat dan menenangkan.",
+          en: "We understand that visiting the dentist can sometimes feel intimidating—for both children and adults. At Selvia Dental Care, we take time to listen to your concerns, explain treatment options and upfront costs transparently before starting any procedure, and create a calm, welcoming atmosphere."
+        },
+        highlights: {
+          id: [
+            "Ramah & sabar menangani pasien anak maupun pasien yang cemas",
+            "Penjelasan prosedur dan estimasi tarif selalu disampaikan di awal",
+            "Ruang praktik bersih, steril, dan dilengkapi musik yang menenangkan"
+          ],
+          en: [
+            "Gentle & patient approach for children and anxious patients",
+            "Clear procedure explanations and upfront fee estimates before treatment",
+            "Clean, sterile treatment rooms with calming background music"
+          ]
+        }
+      },
+
+      // 4 Pilar Keunggulan Klinik
+      pillars: [
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>`,
+          title: { id: "Transparansi Tarif di Awal", en: "Upfront Cost Transparency" },
+          desc: {
+            id: "Dokter dan perawat selalu menginformasikan rencana tindakan beserta estimasi biayanya sebelum perawatan dimulai.",
+            en: "Our dentist and nurses always inform you of the treatment plan and estimated costs before any procedure begins."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+          title: { id: "Sabar & Anti-Cemas", en: "Patient & Anxiety-Free Care" },
+          desc: {
+            id: "Pendekatan lembut untuk anak-anak maupun pasien yang takut ke dokter gigi, dilengkapi musik menenangkan agar Anda rileks.",
+            en: "Gentle care tailored for children and nervous patients, accompanied by calming music to help you feel completely at ease."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>`,
+          title: { id: "Standar Steril & Higienis", en: "Strict Sterile Standards" },
+          desc: {
+            id: "Kebersihan ruang praktik dan sterilisasi instrumen medis dijaga ketat demi keamanan setiap pasien.",
+            en: "Spotless treatment rooms and strict medical instrument sterilization ensure maximum safety for every visit."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+          title: { id: "Jadwal Pagi & Sore", en: "Morning & Evening Sessions" },
+          desc: {
+            id: "Buka dua sesi setiap Senin–Sabtu (08.00–12.00 & 16.00–20.00 WITA) sehingga mudah menyesuaikan jam sekolah atau kerja.",
+            en: "Open twice daily Monday–Saturday (8 AM–12 PM & 4 PM–8 PM) to fit around your work or school schedule."
+          }
+        }
+      ],
+
+      // 6 Daftar Layanan (Dummy — Mudah Diedit)
+      services: [
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`,
+          title: { id: "Scaling & Pembersihan Karang Gigi", en: "Scaling & Teeth Cleaning" },
+          desc: {
+            id: "Membersihkan plak, karang gigi, dan noda secara menyeluruh untuk mencegah radang gusi serta menjaga napas tetap segar.",
+            en: "Thorough removal of plaque, tartar, and surface stains to prevent gum inflammation and keep your breath fresh."
+          },
+          waText: {
+            id: "Halo Selvia Dental Care (SDC), saya ingin menanyakan jadwal dan estimasi biaya untuk layanan Scaling & Pembersihan Karang Gigi.",
+            en: "Hello Selvia Dental Care (SDC), I would like to inquire about schedule and estimated cost for Scaling & Teeth Cleaning."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>`,
+          title: { id: "Perawatan Gigi Anak", en: "Pediatric Dental Care" },
+          desc: {
+            id: "Pemeriksaan rutin, pembersihan, dan penambalan gigi anak dengan pendekatan yang sabar, ramah, dan bebas rasa takut.",
+            en: "Routine check-ups, cleaning, and gentle fillings for children with a patient, friendly, and fear-free approach."
+          },
+          waText: {
+            id: "Halo Selvia Dental Care (SDC), saya ingin reservasi konsultasi perawatan gigi untuk anak saya.",
+            en: "Hello Selvia Dental Care (SDC), I would like to book a dental consultation for my child."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`,
+          title: { id: "Tambal Gigi Estetik", en: "Aesthetic Composite Filling" },
+          desc: {
+            id: "Mengatasi gigi berlubang atau patah menggunakan bahan tambalan sewarna gigi asli yang kuat, rapi, dan tampak natural.",
+            en: "Restoring cavities or chipped teeth with durable, tooth-colored composite material for a seamless natural look."
+          },
+          waText: {
+            id: "Halo Selvia Dental Care (SDC), saya ingin konsultasi dan tanya estimasi biaya untuk Tambal Gigi Estetik.",
+            en: "Hello Selvia Dental Care (SDC), I would like to consult and ask about estimated fees for Aesthetic Dental Filling."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>`,
+          title: { id: "Cabut Gigi Tanpa Cemas", en: "Gentle Tooth Extraction" },
+          desc: {
+            id: "Penanganan pencabutan gigi sulung anak maupun gigi dewasa secara hati-hati dengan prosedur yang meminimalkan rasa sakit.",
+            en: "Careful extraction of primary or adult teeth performed gently to minimize discomfort and anxiety."
+          },
+          waText: {
+            id: "Halo Selvia Dental Care (SDC), saya ingin menanyakan jadwal konsultasi untuk Cabut Gigi.",
+            en: "Hello Selvia Dental Care (SDC), I would like to inquire about an appointment for Tooth Extraction."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>`,
+          title: { id: "Perawatan Saluran Akar", en: "Root Canal Treatment" },
+          desc: {
+            id: "Mengatasi infeksi saraf dan nyeri gigi berdenyut agar gigi asli Anda tetap dapat dipertahankan tanpa harus dicabut.",
+            en: "Treating nerve infections and throbbing toothaches so your natural tooth can be preserved safely."
+          },
+          waText: {
+            id: "Halo Selvia Dental Care (SDC), saya ingin konsultasi mengenai Perawatan Saluran Akar gigi.",
+            en: "Hello Selvia Dental Care (SDC), I would like to consult regarding Root Canal Treatment."
+          }
+        },
+        {
+          icon: `<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>`,
+          title: { id: "Bleaching & Estetika Gigi", en: "Teeth Whitening & Aesthetics" },
+          desc: {
+            id: "Mencerahkan warna gigi yang kusam secara aman di bawah pengawasan dokter gigi agar senyum terlihat lebih cerah dan percaya diri.",
+            en: "Safely brightening discolored teeth under professional dental supervision for a radiant, confident smile."
+          },
+          waText: {
+            id: "Halo Selvia Dental Care (SDC), saya ingin informasi mengenai perawatan Bleaching / pemutihan gigi.",
+            en: "Hello Selvia Dental Care (SDC), I would like information about Teeth Whitening / Bleaching."
+          }
+        }
+      ],
+
+      // Ulasan Asli Pasien dari Google Maps Selvia Dental Care
+      reviews: [
+        {
+          name: "Puji Lestari",
+          badge: "6 reviews",
+          initials: "PL",
+          color: "bg-teal-100 text-teal-800",
+          quote: "Dokter dan perawat nya ramah, sebelum melakukan tindakan selalu kasih tahu tarifnya dulu"
+        },
+        {
+          name: "Panji Nila",
+          badge: "9 reviews",
+          initials: "PN",
+          color: "bg-sky-100 text-sky-800",
+          quote: "Saya awalnya ragu apakah dr.selvia bs menyelesaikan dental care anak kami, karna di dentist sebelumnya dokter tdk bs menuntaskan perawatan anak kami 100% karena memang anak kami yg takut dan tdk bs menahan sakit, namun, dr. Selvia berbeda, sangat sabar dan telaten!"
+        },
+        {
+          name: "Brafiana Shinta",
+          badge: "Local Guide • 26 reviews",
+          initials: "BS",
+          color: "bg-amber-100 text-amber-800",
+          quote: "Tempatnya sangat bersih, pelayanannya ramah sekali, dokternya hebat bisa treat pasien dg nyaman, saat saya deg deg an dokter play musik untuk membantu menenangkan dan juga diberikan makanan karna saya belum makan saat mau cabut gigi, sangat luar biasa tdk mengecewakan"
+        },
+        {
+          name: "Ricky Marlissa",
+          badge: "Local Guide • 531 reviews",
+          initials: "RM",
+          color: "bg-emerald-100 text-emerald-800",
+          quote: "Akses Mudah, pelayanan Sangat Baik, Bersih dan Nyaman. Buka pada Pagi dan Sore Hari. Very very Good Services"
+        },
+        {
+          name: "Pete Iovene",
+          badge: "Local Guide • 29 reviews",
+          initials: "PI",
+          color: "bg-indigo-100 text-indigo-800",
+          quote: "Fantastic staff, and Dentist. Very sterile and clean. Went for a cleaning and was extremely happy with everything.."
+        },
+        {
+          name: "Ni Putu Ayu Saras Pebrianti",
+          badge: "2 reviews",
+          initials: "NP",
+          color: "bg-rose-100 text-rose-800",
+          quote: "pelayanannya bagus bangetttt rekomen sih, harga juga terjangkau"
+        }
+      ],
+
+      // Pertanyaan Umum (FAQ)
+      faqs: [
+        {
+          q: {
+            id: "Apakah harus membuat janji (reservasi) terlebih dahulu sebelum datang?",
+            en: "Do I need to book an appointment in advance before visiting?"
+          },
+          a: {
+            id: "Sangat disarankan untuk menghubungi kami via WhatsApp terlebih dahulu agar Anda mendapatkan slot jadwal pagi atau sore tanpa perlu menunggu lama di klinik.",
+            en: "We highly recommend messaging us on WhatsApp beforehand so we can reserve your morning or evening time slot and minimize waiting time."
+          }
+        },
+        {
+          q: {
+            id: "Apakah Selvia Dental Care melayani pemeriksaan dan perawatan gigi anak?",
+            en: "Does Selvia Dental Care provide dental check-ups and treatments for children?"
+          },
+          a: {
+            id: "Ya, kami sangat ramah anak. Dokter kami terbiasa menangani pasien anak dengan pendekatan yang sabar, lembut, dan menyenangkan sehingga anak tidak merasa takut.",
+            en: "Yes, we are very kid-friendly. Our dentist is experienced in treating children with a patient, gentle, and reassuring approach so kids feel comfortable."
+          }
+        },
+        {
+          q: {
+            id: "Apakah biaya perawatan akan diinformasikan sebelum tindakan dilakukan?",
+            en: "Will treatment costs be explained before any procedure is performed?"
+          },
+          a: {
+            id: "Tentu. Transparansi biaya adalah komitmen kami—dokter akan selalu menjelaskan kondisi gigi, pilihan perawatan, dan estimasi tarif terlebih dahulu sebelum Anda menyetujui tindakan.",
+            en: "Absolutely. Upfront cost transparency is our commitment—our dentist always explains your dental condition, treatment options, and estimated fees before you approve any procedure."
+          }
+        },
+        {
+          q: {
+            id: "Kapan saja jam praktik Selvia Dental Care buka?",
+            en: "What are Selvia Dental Care's opening hours?"
+          },
+          a: {
+            id: "Kami buka setiap hari Senin hingga Sabtu dalam dua sesi: Sesi Pagi pukul 08.00 – 12.00 WITA dan Sesi Sore pukul 16.00 – 20.00 WITA. Hari Minggu klinik tutup.",
+            en: "We are open Monday through Saturday in two sessions: Morning (8:00 AM – 12:00 PM) and Evening (4:00 PM – 8:00 PM WITA). Closed on Sundays."
+          }
+        }
+      ],
+
+      // Jadwal Praktik Mingguan (dayIndex mengikuti JavaScript Date.getDay(): 0 = Minggu, 1 = Senin, dst.)
+      hours: [
+        { dayIndex: 1, day: { id: "Senin", en: "Monday" }, morning: "08.00 – 12.00", evening: "16.00 – 20.00", closed: false },
+        { dayIndex: 2, day: { id: "Selasa", en: "Tuesday" }, morning: "08.00 – 12.00", evening: "16.00 – 20.00", closed: false },
+        { dayIndex: 3, day: { id: "Rabu", en: "Wednesday" }, morning: "08.00 – 12.00", evening: "16.00 – 20.00", closed: false },
+        { dayIndex: 4, day: { id: "Kamis", en: "Thursday" }, morning: "08.00 – 12.00", evening: "16.00 – 20.00", closed: false },
+        { dayIndex: 5, day: { id: "Jumat", en: "Friday" }, morning: "08.00 – 12.00", evening: "16.00 – 20.00", closed: false },
+        { dayIndex: 6, day: { id: "Sabtu", en: "Saturday" }, morning: "08.00 – 12.00", evening: "16.00 – 20.00", closed: false },
+        { dayIndex: 0, day: { id: "Minggu", en: "Sunday" }, morning: "", evening: "", closed: true }
+      ]
+    };
+
+    /**
+     * Kamus Teks UI Dwibahasa (Indonesia & Inggris)
+     */
+    const UI_STRINGS = {
+      id: {
+        navServices: "Layanan",
+        navWhy: "Keunggulan",
+        navDoctor: "Dokter",
+        navReviews: "Ulasan",
+        navFaq: "Pertanyaan Umum (FAQ)",
+        navLocation: "Jadwal & Lokasi",
+        navBookBtn: "Booking via WA",
+        heroBadge: "5.0 Rating Google Maps • Singaraja, Bali",
+        heroTitle: "Perawatan Gigi Nyaman, Ramah Anak, dan Transparan di Singaraja",
+        heroSubtitle: 'Di <strong class="text-slate-800 font-semibold">Selvia Dental Care (SDC)</strong>, setiap tindakan selalu diawali penjelasan prosedur dan rincian tarif secara terbuka. Melayani jadwal pagi dan sore dengan standar alat steril untuk kenyamanan seluruh keluarga.',
+        heroPrimaryCta: "Reservasi Jadwal via WhatsApp",
+        heroSecondaryCta: "Lihat Daftar Layanan",
+        heroHoursQuick: "Senin–Sabtu: 08.00–12.00 & 16.00–20.00",
+        heroFloatTitle: "Sesi Pagi & Sore • Senin–Sabtu",
+        heroFloatSub: "Info estimasi tarif selalu dijelaskan di awal",
+        whyTag: "Mengapa Memilih SDC",
+        whyHeading: "Kenyamanan Pasien adalah Prioritas Utama Kami",
+        servicesTag: "Layanan Perawatan Gigi",
+        servicesHeading: "Solusi Kesehatan & Estetika Gigi Keluarga",
+        servicesSub: "Klik tombol pada layanan di bawah untuk menanyakan jadwal atau estimasi biaya langsung melalui WhatsApp.",
+        serviceCardCta: "Tanya Layanan Ini",
+        doctorTag: "Tentang Dokter & Klinik",
+        doctorBadge: "Praktisi Utama SDC",
+        doctorCta: "Konsultasi Keluhan via WhatsApp",
+        reviewsHeading: "Apa Kata Pasien Selvia Dental Care?",
+        reviewsSwipeHint: "← Geser ke samping untuk membaca ulasan lainnya →",
+        reviewsAllBtn: "Lihat di Google Maps",
+        googleReviewLabel: "Ulasan Google",
+        faqTag: "Informasi Pasien",
+        faqHeading: "Pertanyaan yang Sering Diajukan",
+        locTag: "Kunjungi Klinik Kami",
+        locHeading: "Jadwal Praktik & Lokasi di Singaraja",
+        hoursTitle: "Jam Praktik Mingguan",
+        todayBadge: "Hari Ini",
+        closedLabel: "Tutup",
+        addressLabel: "Alamat Klinik",
+        waLabel: "WhatsApp Reservasi",
+        openMapsBtn: "Buka di Google Maps",
+        chatWaNowBtn: "Chat WhatsApp Sekarang",
+        stickyLocBtn: "Lokasi",
+        stickyWaBtn: "Booking via WA",
+        generalWaMessage: "Halo Selvia Dental Care (SDC), saya ingin reservasi jadwal konsultasi.\nNama: \nKeluhan/Layanan: \nPilihan Sesi (Pagi/Sore): "
+      },
+      en: {
+        navServices: "Services",
+        navWhy: "Why SDC",
+        navDoctor: "Dentist",
+        navReviews: "Reviews",
+        navFaq: "FAQ",
+        navLocation: "Hours & Location",
+        navBookBtn: "Book via WA",
+        heroBadge: "5.0 Google Maps Rating • Singaraja, Bali",
+        heroTitle: "Gentle, Kid-Friendly & Transparent Dental Care in Singaraja",
+        heroSubtitle: 'At <strong class="text-slate-800 font-semibold">Selvia Dental Care (SDC)</strong>, every treatment begins with clear procedure explanations and upfront pricing. Open morning and evening sessions with strict sterilization standards for the whole family.',
+        heroPrimaryCta: "Book Appointment via WhatsApp",
+        heroSecondaryCta: "Explore Dental Services",
+        heroHoursQuick: "Mon–Sat: 8:00 AM–12:00 PM & 4:00 PM–8:00 PM",
+        heroFloatTitle: "Morning & Evening • Mon–Sat",
+        heroFloatSub: "Upfront fee estimates explained before treatment",
+        whyTag: "Why Choose SDC",
+        whyHeading: "Your Comfort & Peace of Mind Come First",
+        servicesTag: "Dental Treatments",
+        servicesHeading: "Complete Family & Aesthetic Dental Care",
+        servicesSub: "Tap any service below to ask about availability or estimated pricing directly on WhatsApp.",
+        serviceCardCta: "Inquire This Service",
+        doctorTag: "About Our Dentist & Clinic",
+        doctorBadge: "Lead Dentist at SDC",
+        doctorCta: "Consult via WhatsApp",
+        reviewsHeading: "What Our Patients Say on Google",
+        reviewsSwipeHint: "← Swipe sideways to read more reviews →",
+        reviewsAllBtn: "View on Google Maps",
+        googleReviewLabel: "Google Review",
+        faqTag: "Patient Info",
+        faqHeading: "Frequently Asked Questions",
+        locTag: "Visit Our Clinic",
+        locHeading: "Practice Hours & Location in Singaraja",
+        hoursTitle: "Weekly Opening Hours",
+        todayBadge: "Today",
+        closedLabel: "Closed",
+        addressLabel: "Clinic Address",
+        waLabel: "WhatsApp Booking",
+        openMapsBtn: "Open in Google Maps",
+        chatWaNowBtn: "Chat on WhatsApp Now",
+        stickyLocBtn: "Location",
+        stickyWaBtn: "Book via WA",
+        generalWaMessage: "Hello Selvia Dental Care (SDC), I would like to book a dental appointment.\nName: \nConcern/Service: \nPreferred Session (Morning/Evening): "
+      }
+    };
+
+    let currentLang = "id";
+
+    /**
+     * Helper membuat URL WhatsApp dengan pesan ter-encode otomatis
+     */
+    function buildWaUrl(message) {
+      return `https://wa.me/${CLINIC_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    /**
+     * Render seluruh konten dinamis sesuai bahasa yang dipilih
+     */
+    function renderPageContent() {
+      const t = UI_STRINGS[currentLang];
+
+      // 1. Update atribut lang pada <html>
+      document.documentElement.lang = currentLang;
+
+      // 2. Update seluruh elemen statis dengan atribut data-i18n
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) {
+          el.innerHTML = t[key];
+        }
+      });
+
+      // 3. Update tautan WhatsApp utama
+      const generalWaUrl = buildWaUrl(t.generalWaMessage);
+      ["nav-wa-btn", "hero-wa-btn", "doctor-wa-btn", "bottom-wa-btn", "sticky-wa-btn"].forEach((id) => {
+        const btn = document.getElementById(id);
+        if (btn) btn.href = generalWaUrl;
+      });
+
+      // 4. Render 4 Pilar Kepercayaan
+      const pillarsGrid = document.getElementById("pillars-grid");
+      pillarsGrid.innerHTML = CLINIC_CONFIG.pillars
+        .map(
+          (item) => `
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-xs hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-4">
+              ${item.icon}
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">${item.title[currentLang]}</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">${item.desc[currentLang]}</p>
+          </div>
+        `
+        )
+        .join("");
+
+      // 5. Render 6 Kartu Layanan dengan Smart Pre-filled WhatsApp
+      const servicesGrid = document.getElementById("services-grid");
+      servicesGrid.innerHTML = CLINIC_CONFIG.services
+        .map((srv) => {
+          const serviceWaLink = buildWaUrl(srv.waText[currentLang]);
+          return `
+            <div class="flex flex-col justify-between bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs hover:border-brand-300 hover:shadow-md transition-all">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-4">
+                  ${srv.icon}
+                </div>
+                <h3 class="text-lg font-extrabold text-slate-900 mb-2">${srv.title[currentLang]}</h3>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">${srv.desc[currentLang]}</p>
+              </div>
+              <a href="${serviceWaLink}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-2.5 rounded-xl bg-brand-50 hover:bg-brand-700 text-brand-800 hover:text-white font-bold text-sm transition-colors">
+                <span>${t.serviceCardCta}</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          `;
+        })
+        .join("");
+
+      // 6. Render Profil Dokter
+      document.getElementById("doctor-name").textContent = CLINIC_CONFIG.doctor.name;
+      document.getElementById("doctor-role").textContent = CLINIC_CONFIG.doctor.role[currentLang];
+      document.getElementById("doctor-bio").textContent = CLINIC_CONFIG.doctor.bio[currentLang];
+      const docImg = document.getElementById("doctor-img");
+      if (docImg && CLINIC_CONFIG.doctor.photoUrl) {
+        docImg.src = CLINIC_CONFIG.doctor.photoUrl;
+      }
+
+      const highlightsList = document.getElementById("doctor-highlights");
+      highlightsList.innerHTML = CLINIC_CONFIG.doctor.highlights[currentLang]
+        .map(
+          (point) => `
+          <li class="flex items-start gap-2.5 text-sm sm:text-base font-medium text-slate-700">
+            <svg class="w-5 h-5 text-wa-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            <span>${point}</span>
+          </li>
+        `
+        )
+        .join("");
+
+      // 7. Render Ulasan Pasien Google Maps (Swipeable Cards di HP)
+      const reviewsContainer = document.getElementById("reviews-container");
+      reviewsContainer.innerHTML = CLINIC_CONFIG.reviews
+        .map(
+          (rev) => `
+          <article class="snap-center shrink-0 w-[85vw] sm:w-[340px] md:w-auto flex flex-col justify-between bg-slate-50 rounded-2xl p-6 border border-slate-200/80">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full ${rev.color} font-extrabold text-sm flex items-center justify-center shrink-0">
+                    ${rev.initials}
+                  </div>
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 leading-snug">${rev.name}</h3>
+                    <p class="text-xs text-slate-500">${rev.badge}</p>
+                  </div>
+                </div>
+                <!-- Google Icon kecil -->
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                  <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+                </svg>
+              </div>
+
+              <!-- 5 Bintang -->
+              <div class="flex items-center gap-0.5 text-amber-400 mb-3" aria-label="5 dari 5 bintang">
+                ${Array(5)
+                  .fill(
+                    `<svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>`
+                  )
+                  .join("")}
+              </div>
+
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed">“${rev.quote}”</p>
+            </div>
+            <p class="text-xs font-semibold text-slate-400 mt-4 pt-3 border-t border-slate-200/70">${t.googleReviewLabel}</p>
+          </article>
+        `
+        )
+        .join("");
+
+      // 8. Render FAQ Accordion
+      const faqList = document.getElementById("faq-list");
+      faqList.innerHTML = CLINIC_CONFIG.faqs
+        .map(
+          (faq, index) => `
+          <div class="faq-item bg-white rounded-2xl border border-slate-200/80 overflow-hidden ${index === 0 ? "open" : ""}">
+            <button type="button" onclick="toggleFaq(this)" class="w-full min-h-[56px] px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-base hover:bg-slate-50/70 transition-colors">
+              <span>${faq.q[currentLang]}</span>
+              <svg class="faq-chevron w-5 h-5 text-brand-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-answer px-5 pb-4 text-sm sm:text-base text-slate-600 leading-relaxed ${index === 0 ? "" : "hidden"}">
+              ${faq.a[currentLang]}
+            </div>
+          </div>
+        `
+        )
+        .join("");
+
+      // 9. Render Jadwal Praktik & Highlight Hari Ini Secara Otomatis
+      const todayIndex = new Date().getDay();
+      const hoursTable = document.getElementById("hours-table");
+      hoursTable.innerHTML = CLINIC_CONFIG.hours
+        .map((row) => {
+          const isToday = row.dayIndex === todayIndex;
+          return `
+            <div class="py-3.5 flex items-center justify-between gap-2 ${isToday ? "bg-brand-50/60 -mx-4 px-4 rounded-xl" : ""}">
+              <div class="flex items-center gap-2">
+                <span class="text-sm sm:text-base font-bold ${isToday ? "text-brand-800" : "text-slate-800"}">${row.day[currentLang]}</span>
+                ${isToday ? `<span class="text-[11px] font-extrabold uppercase tracking-wide bg-brand-700 text-white px-2 py-0.5 rounded-md">${t.todayBadge}</span>` : ""}
+              </div>
+              <div class="text-right">
+                ${
+                  row.closed
+                    ? `<span class="inline-block text-xs sm:text-sm font-bold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-lg">${t.closedLabel}</span>`
+                    : `<div class="text-xs sm:text-sm font-semibold text-slate-700 space-y-0.5">
+                        <span class="block">${row.morning}</span>
+                        <span class="block">${row.evening}</span>
+                      </div>`
+                }
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    /**
+     * Ganti Bahasa ID / EN
+     */
+    function setLanguage(lang) {
+      currentLang = lang;
+
+      const btnId = document.getElementById("btn-lang-id");
+      const btnEn = document.getElementById("btn-lang-en");
+
+      if (lang === "id") {
+        btnId.className = "px-2.5 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-brand-700 shadow-sm";
+        btnEn.className = "px-2.5 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-500 hover:text-slate-800";
+      } else {
+        btnEn.className = "px-2.5 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-brand-700 shadow-sm";
+        btnId.className = "px-2.5 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-500 hover:text-slate-800";
+      }
+
+      renderPageContent();
+    }
+
+    /**
+     * Buka / Tutup Accordion FAQ
+     */
+    function toggleFaq(buttonEl) {
+      const item = buttonEl.closest(".faq-item");
+      const answer = item.querySelector(".faq-answer");
+      const isOpen = item.classList.contains("open");
+
+      if (isOpen) {
+        item.classList.remove("open");
+        answer.classList.add("hidden");
+      } else {
+        item.classList.add("open");
+        answer.classList.remove("hidden");
+      }
+    }
+
+    /**
+     * Kontrol Menu Hamburger Mobile
+     */
+    const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
+    const mobileMenuDrawer = document.getElementById("mobile-menu-drawer");
+    const iconHamburger = document.getElementById("icon-hamburger");
+    const iconClose = document.getElementById("icon-close");
+
+    function closeMobileMenu() {
+      mobileMenuDrawer.classList.add("hidden");
+      iconHamburger.classList.remove("hidden");
+      iconClose.classList.add("hidden");
+    }
+
+    mobileMenuToggle.addEventListener("click", () => {
+      const isHidden = mobileMenuDrawer.classList.contains("hidden");
+      if (isHidden) {
+        mobileMenuDrawer.classList.remove("hidden");
+        iconHamburger.classList.add("hidden");
+        iconClose.classList.remove("hidden");
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    // Inisialisasi halaman saat pertama kali dibuka
+    document.addEventListener("DOMContentLoaded", () => {
+      renderPageContent();
+    });
+  </script>
+</body>
+</html>
